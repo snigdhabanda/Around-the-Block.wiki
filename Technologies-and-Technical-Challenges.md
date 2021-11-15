@@ -1,0 +1,6 @@
+- MongoDB
+- Express.js
+- React.js
+- Node.js
+- Google Speech-to-text API
+- Google Map API
