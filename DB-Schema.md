@@ -17,7 +17,7 @@
 - time 
 - guests
 
-### friendsRequest
+### friendsRequests
 - id
 - requester_id
 - recipient_id
