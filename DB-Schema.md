@@ -13,7 +13,8 @@
 - title 
 - description 
 - picture -bonus
-- location -click on map and get lat/long coords
+- latitude
+- longitude -click on map and get lat/long coords
 - time 
 - guests
 
