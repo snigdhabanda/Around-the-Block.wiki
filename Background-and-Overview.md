@@ -1,6 +1,6 @@
 ## Around the Block
 
-Around the Block is an invite-only app designed for seniors to join social events. 
+Around the Block is an invite-only app designed on google chrome for seniors to join social events. 
 
 ## Background and Overview 
 
