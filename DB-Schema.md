@@ -3,8 +3,8 @@
 - name (key)
 - email
 - password
-- events_planned
-- events_hosted
+- eventsPlanned
+- eventsHosted
 - friends
 
 ### events
