@@ -1,3 +1,5 @@
+Team Members: Emily Wu, Feifei Yang, Hien Nguyen, Snigdha Banda
+
 11/15 
 
 morning first discussion: db schema, backend routes, state, frontend routes, git feature branches (review process?), and main components structure designed (All)
