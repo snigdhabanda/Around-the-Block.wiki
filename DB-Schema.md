@@ -23,7 +23,15 @@
 - recipient_id
 - status
 
+### eventInvitation
+- id
+- event_id
+- inviter_id
+- recipient_id
+- status
+
 ### spaces (friends-invite-only)
+- id
 - title
 - time
 - guests
