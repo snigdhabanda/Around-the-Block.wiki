@@ -11,14 +11,15 @@
 `PATCH users/:id` 
 
 **note to frontend: update route should be triggered when** 
-1. user update name/email 
-2. friendRequest accepted 
-3. user create an event (host) 
-4. user join an event
+1. user update name/email (needed key => name: string, email: string)
+2. friendRequest accepted (needed key => friends: objectId)
+3. user create an event (needed key => eventHosted: objectId) 
+4. user join an event (needed key => eventJoined: objectId) 
 
 `PATCH users/:id/unfriend`
 
 **note to frontend: this route is triggered when user unfriend someone**
+needed key => friends: objectId
 
 `DELETE users/user_id` -bonus
 
