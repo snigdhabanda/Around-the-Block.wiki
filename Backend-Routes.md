@@ -2,7 +2,7 @@
 
 `GET users/`
 
-**note to frontend:* 
+**note to frontend:**
 
 needed key => filter: string (for search name)
 
