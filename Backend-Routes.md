@@ -17,7 +17,8 @@
 4. user join an event
 
 `PATCH users/:id/unfriend`
-**note to frontend: this route is triggered when user unfriend someone
+
+**note to frontend: this route is triggered when user unfriend someone**
 
 `DELETE users/user_id` -bonus
 
