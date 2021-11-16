@@ -1,9 +1,9 @@
 ### users (collection)
 - id
-- name (key)
+- name
 - email
 - password
-- eventsPlanned
+- eventsJoined
 - eventsHosted
 - friends
 
