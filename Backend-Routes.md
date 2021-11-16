@@ -1,6 +1,10 @@
 ### users
 
-`GET users` (accept a filter for search friends)
+`GET users/`
+
+**note to frontend:* 
+
+needed key => filter: string (for search name)
 
 `GET users/current` (for user profile page)
 
