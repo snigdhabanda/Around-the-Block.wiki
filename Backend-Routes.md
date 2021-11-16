@@ -19,6 +19,7 @@
 `PATCH users/:id/unfriend`
 
 **note to frontend: this route is triggered when user unfriend someone**
+
 needed key => friends: objectId
 
 `DELETE users/user_id` -bonus
