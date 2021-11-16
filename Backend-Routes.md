@@ -2,13 +2,22 @@
 
 `GET users` (accept a filter for search friends)
 
-`GET users/user_id` 
+`GET users/current` (for user profile page)
 
 `POST users/register`
 
 `POST users/login`
 
-`PATCH users/user_id`
+`PATCH users/:id` 
+
+**note to frontend: update route should be triggered when** 
+1. user update name/email 
+2. friendRequest accepted 
+3. user create an event (host) 
+4. user join an event
+
+`PATCH users/:id/unfriend`
+**note to frontend: this route is triggered when user unfriend someone
 
 `DELETE users/user_id` -bonus
 
