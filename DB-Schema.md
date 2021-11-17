@@ -20,15 +20,15 @@
 
 ### friendsRequests
 - id
-- requester_id
-- recipient_id
+- requester
+- recipient
 - status
 
 ### eventInvitation
 - id
-- event_id
-- inviter_id
-- recipient_id
+- event
+- inviter
+- recipient
 - status
 
 ### spaces (friends-invite-only)
