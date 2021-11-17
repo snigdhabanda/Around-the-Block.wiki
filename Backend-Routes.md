@@ -40,17 +40,24 @@ needed key => friends: objectId
 
 ### friendsRequests
 
-`GET friends_request/request_id`
+`GET friends_request/request_id` **not implementing this for now**
 
-`POST friends_request`
+`POST friends_request` 
+
+**note to frontend**
+
+needed key: recipient: objectId
 
 `PATCH friends_request/request_id`
 
-`DELETE friends_request/request_id` 
+**note to frontend**
+
+needed key: status: either 'approved' or 'denied'
+
 
 ### eventsInvitation
 
-`GET event_invitation/invitation_id`
+`GET event_invitation/invitation_id` **not implementing this for now**
 
 `POST event_invitation`
 
