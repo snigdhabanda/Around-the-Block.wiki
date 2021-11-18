@@ -16,9 +16,8 @@ needed key => filter: string (for search name)
 
 **note to frontend: update route should be triggered when** 
 1. user update name/email (needed key => name: string, email: string)
-2. friendRequest accepted (needed key => friends: objectId)
-3. user create an event (needed key => eventsHosted: objectId) 
-4. user join an event (needed key => eventsJoined: objectId) 
+2. user create an event (needed key => eventsHosted: objectId) 
+3. user join an event (needed key => eventsJoined: objectId) 
 
 `PATCH users/:id/unfriend`
 
