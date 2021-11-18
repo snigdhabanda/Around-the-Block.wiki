@@ -39,15 +39,15 @@ needed key => friends: objectId
 
 ### friendsRequests
 
-`GET friends_request/request_id` **not implementing this for now**
+`GET friends_request/` (will get all the invites to the current user)
 
-`POST friends_request` 
+`POST friends_request/newRequest` 
 
 **note to frontend**
 
 needed key: recipient: objectId
 
-`PATCH friends_request/request_id`
+`PATCH friends_request/updateRequest`
 
 **note to frontend**
 
