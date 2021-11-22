@@ -9,5 +9,5 @@ Have you ever thought about whether your parents or grandparents are still in to
 As an app designed for seniors to participate in social events, Around the Block needs to:
 - Let users create accounts and recommend friends to join the app.  
 - Allow users to host events by creating events and providing details such as title, description, location, and time. 
-- Allow users to access the events by visualizing the location on a map.
-- Allow users to confirm an existing event by texting or voice messaging.
+- Let users to access the events by visualizing the location on a map.
+- Allow users to signup and login using voice to text technology.
