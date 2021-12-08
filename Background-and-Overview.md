@@ -8,6 +8,9 @@ Have you ever thought about whether your parents or grandparents are still in to
 
 As an app designed for elderly to participate in social events, Around the Block needs to:
 - Let users create accounts and recommend friends to join the app.  
-- Allow users to host events by creating events and providing details such as title, description, location, and time. 
-- Let users to access the events by visualizing the location on a map.
-- Allow users to signup and login using voice to text technology.
+- Clean and simple UI with large font size make it easier for users to navigate.
+- Allow users to signup and login using voice recognition technology.
+- Let users create accounts and update their profiles on user's profile page.
+- Facilitate users send friend requests, accepting friend requests, or deny friend requests in our app.
+- Allow users to host events by creating events, updating events by providing details such as title, description, location, time and images.
+- Users can also leave events on user's profile page.
